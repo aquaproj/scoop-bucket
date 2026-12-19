@@ -1,19 +1,19 @@
 {
-    "version": "2.66.2",
+    "version": "2.66.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aquaproj/aqua/releases/download/v2.66.2/aqua_windows_amd64.zip",
+            "url": "https://github.com/aquaproj/aqua/releases/download/v2.66.3/aqua_windows_amd64.zip",
             "bin": [
                 "aqua.exe"
             ],
-            "hash": "21a78b07f423b7e2094e7ff10737c4f8702c6dfcbd5f8876127635502fd1b270"
+            "hash": "2c75a904c502f7faf592b6ad2af18fb78262c463e3fc71d692ebe32a4b59baa3"
         },
         "arm64": {
-            "url": "https://github.com/aquaproj/aqua/releases/download/v2.66.2/aqua_windows_arm64.zip",
+            "url": "https://github.com/aquaproj/aqua/releases/download/v2.66.3/aqua_windows_arm64.zip",
             "bin": [
                 "aqua.exe"
             ],
-            "hash": "89040157af6e97bc8586ce435c654f0ab1e0c5e31f3fee1fd205c82b7c4aff76"
+            "hash": "4180addefeb49572985f7e3a70b19783b24f6a9236addec0b2b3fad4826246b9"
         }
     },
     "license": "MIT",
